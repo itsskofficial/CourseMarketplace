@@ -9,13 +9,13 @@
     <br/>
     <a href="https://itsskofficial-ethereum-course-marketplace.vercel.app">View Demo</a>
     .
-    <a href="https://github.com/itsskofficial/Web3/Projects/CourseMarketplace/issues">Report Bug</a>
+    <a href="https://github.com/itsskofficial/CourseMarketplace/Projects/CourseMarketplace/issues">Report Bug</a>
     .
-    <a href="https://github.com/itsskofficial/Web3/Projects/CourseMarketplace/issues">Request Feature</a>
+    <a href="https://github.com/itsskofficial/CourseMarketplace/Projects/CourseMarketplace/issues">Request Feature</a>
   </p>
 </p>
 
-![License](https://img.shields.io/github/license/itsskofficial/Web3) 
+![License](https://img.shields.io/github/license/itsskofficial/CourseMarketplace) 
 
 ## Table Of Contents
 
@@ -69,7 +69,7 @@ To get a local copy up and running follow these simple example steps.
 
 1. **Clone the repo**
    ```sh
-   git clone https://github.com/itsskofficial/Web3
+   git clone https://github.com/itsskofficial/CourseMarketplace
 
 2. **Enter into the direcory**
    ```sh
